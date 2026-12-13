@@ -1,1 +1,0 @@
-# nakupni-seznams
